@@ -38,4 +38,5 @@ Below is a template based in Markdown format. (Any Working Groups Member should 
 
 ## Others Channel activity
 
- - WG Members are able to provide statistics```
+ - WG Members are able to provide statistics
+```
