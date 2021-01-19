@@ -1,4 +1,4 @@
-Below is a template based in Markdown format. (Any Working Groups Member should be able to access)
+Below is a template based in Markdown format based on the Apache Org. template. (Any Working Groups Member should be able to access)
 
 ```
 
