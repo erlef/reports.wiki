@@ -36,7 +36,7 @@ Below is a template based in Markdown format. (Any Working Groups Member should 
 ## Chat activity: 
  - WG Members are able to provide statistics
 
-## Others Channel activity
+## Others Channels activity
 
  - WG Members are able to provide statistics
 ```
