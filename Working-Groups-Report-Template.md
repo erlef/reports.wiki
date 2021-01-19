@@ -1,4 +1,6 @@
-## Description: 
+Below is a template based in Markdown format. (Any Working Groups Member should be able to access)
+
+```## Description: 
  - The Erlang Ecosystem Foundation Infrastructure Working Group (Infra-WG) exists to provide technical support and services to the BEAM community.
  
 ## Issues: 
@@ -34,4 +36,4 @@
 
 ## Others Channel activity
 
- - WG Members are able to provide statistics
+ - WG Members are able to provide statistics```
